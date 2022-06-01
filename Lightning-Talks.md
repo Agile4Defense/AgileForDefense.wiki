@@ -1,6 +1,6 @@
 This page is the place for Agile for Defense attendees to sign up for 10-minute lightning talks.
 
-To sign up for a future lightning talk, just hit the 'Edit' button and put your name and topic in the table below. Note that you will need to be signed in to GitHub to edit this page. Don't have a GitHub account? What are you waiting for, do it, do it now!
+To sign up for a future lightning talk, just hit the **Edit** button and put your name and topic in the table below. Note that you will need to be signed in to GitHub to edit this page. Don't have a GitHub account? What are you waiting for, do it, do it now!
 
 We anticipate doing up to three lightning talks a month on a first come first serve basis. Want to sign up but afraid you might not be able to attend next month? Don't worry, we'll just move down the list and catch you next time!
 
