@@ -8,11 +8,17 @@ We anticipate doing up to three lightning talks a month on a first come first se
 
 | Speaker        | Topic                       |
 | -------------- | --------------------------- |
-| Darin Plum     | All About Lightning Talks   |
-| Justin Worrell | Simple Made Easy            |
-| Mike Ballou    | Using GitHub for Book Notes |
+|                |                             |
+|                |                             |
+|                |                             |
 
 
 # Past Topics
 
 ## June 2022
+
+| Speaker        | Topic                       |
+| -------------- | --------------------------- |
+| Darin Plum     | All About Lightning Talks   |
+| Justin Worrell | Simple Made Easy            |
+| Mike Ballou    | Using GitHub for Book Notes |
