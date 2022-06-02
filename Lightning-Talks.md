@@ -6,11 +6,11 @@ We anticipate doing up to three lightning talks a month on a first come first se
 
 # Signup Sheet
 
-| Speaker        | Topic                       |
-| -------------- | --------------------------- |
-|                |                             |
-|                |                             |
-|                |                             |
+| Speaker              | Topic                 |
+| -------------------- | --------------------- |
+| << your name here >> | << your topic here >> |
+|                      |                       |
+|                      |                       |
 
 
 # Past Topics
