@@ -8,7 +8,7 @@ We anticipate doing up to three lightning talks a month on a first come first se
 
 | Speaker              | Topic                 |
 | -------------------- | --------------------- |
-| << your name here >> | << your topic here >> |
+| Eric Ewing | Army Mission Command Philosophy |
 |                      |                       |
 |                      |                       |
 
