@@ -8,7 +8,7 @@ We anticipate doing up to three lightning talks a month on a first come first se
 
 | Speaker              | Topic                 |
 | -------------------- | --------------------- |
-| Eric Ewing | Army Mission Command Philosophy |
+| Eric Ewing | Red and Blue Work from Leadership is Language |
 |                      |                       |
 |                      |                       |
 
