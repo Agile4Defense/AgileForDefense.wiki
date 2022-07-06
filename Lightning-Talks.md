@@ -6,11 +6,11 @@ We anticipate doing up to three lightning talks a month on a first come first se
 
 # Signup Sheet
 
-| Speaker              | Topic                 |
-| -------------------- | --------------------- |
-| Eric Ewing | Red and Blue Work from Leadership is Language |
-|                      |                       |
-|                      |                       |
+| Speaker        | Topic                                         |
+| -------------- | --------------------------------------------- |
+| Eric Ewing     | Red and Blue Work from Leadership is Language |
+| Steve Miller   | Lessons from the book 'Switch'                |
+|                |                                               |
 
 
 # Past Topics
