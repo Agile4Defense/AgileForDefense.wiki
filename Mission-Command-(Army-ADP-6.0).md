@@ -1,7 +1,8 @@
 # Auftragstaktik Full Text 
 ## Introduction
 I came upon this topic somewhat accidently. I was learning about the Battle of France, and why France fell so fast. It took only 6 weeks for the German military to defeat the French despite all the advantages that the French had. What I discovered was something that's already well known, but I had never heard of. Not only was it well known, but it was already US Army doctrine.
-> "Mission command: the exercise of authority and direction by the commander using mission orders to enable disciplined initiative within the commander's intent to empower agile and adaptive leaders in the conduct of unified land operations." >
+> "Mission command: the exercise of authority and direction by the commander using mission orders to enable disciplined initiative within the commander's intent to empower agile and adaptive leaders in the conduct of unified land operations."
+
 -- ADP 6.0 Mission Command May 2012
 Auftragstaktik, or Mission Command in English, is a military philosophy developed by Prussian military scholars in the early 19th century. This philosophy turns traditional command and control on it's head by pushing authority as close to the front lines (the military experts actually fighting) as possible. In warfare, problems are often emergent, meaning they arise suddenly and unexpectedly. Static planning doesn't enable people to respond to emergent issues, so to address this, Auftragstaktik focuses on distributed fluid decision making and mutual trust between commander and unit. What I find most interesting about this philosophy, though, is how much it has in common with 'Agile" thinking.
 It's not uncommon that I've heard objections to "Agile" such as:
