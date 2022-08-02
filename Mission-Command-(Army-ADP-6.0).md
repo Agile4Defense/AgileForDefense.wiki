@@ -1,5 +1,4 @@
-# Auftragstaktik Full Text 
-## Introduction
+# Introduction
 I came upon this topic somewhat accidently. I was learning about the Battle of France, and why France fell so fast. It took only 6 weeks for the German military to defeat the French despite all the advantages that the French had. What I discovered was something that's already well known, but I had never heard of. Not only was it well known, but it was already US Army doctrine.
 
 > "Mission command: the exercise of authority and direction by the commander using mission orders to enable disciplined initiative within the commander's intent to empower agile and adaptive leaders in the conduct of unified land operations."
@@ -18,7 +17,7 @@ or
 
 However, studying the history and content of Auftragstaktik not only shows that this style of thinking is possible in the military context, but that it has a long rich history in military thought and our customer has already adopted this philosophy, as a matter of necessity, to address dangerous emergent problems.
 
-### History
+## History
 
 The story of Auftragstaktik starts with Napoleon Bonaparte. Napoleon was the Emperor of France (Empereur des Fran çais) from 1804 to 1814. Napoleon had significantly expanded the French Empire through military action and the King of Prussia, Fredrick William III, as upset that Napoleon's conquest of Europe was decreasing Prussian influence on the continent In order to stop that he started a war with France However, by 1806 Napoleon, accompanied by his Grande Armee of 180,000 soldiers, had invaded Prussia This campaign ended quickly, culminating in a decisive Prussian defeat at the twin battles of Jena and Auerstedt At this point Fredrick was no longer able to maintain command of his army, due to the loss of too many of his officers, and Prussia felt under French rule. Napoleon went on t6 defeat the Russian army and reorganize Prussia, splitting it in half creating the state of Westphalia.
 
@@ -32,11 +31,11 @@ Following Napoleon's defeat, the German states were reorganized into a confedera
 
 He then lead the Prussian army against the French empire, which as lead by Napoleon Ill. The Prussians successfully occupied Paris. At which point they held a short parade and departed 2 days later; but only after receiving a payment of 2 hundred million francs, the estimated cost of the Prussian defeat by Napoleon.
 
-### Understanding the Prussian-German relationship
+## Understanding the Prussian-German relationship
 
 The German states, including Prussia, formed a confederation under the Austrian King following the defeat of Napoleon (The conferences were actually happening during Napoleon's return from Exile and agreements were signed 3 days after his defeat at Waterloo). 50 years later Moltke was instrumental in defeating Austria and it's allies in the Austro-Prussian war, resulting in Austria being removed from the German confederation and Prussia's king becoming the leader of the German confederation, ultimately placing the military forces of the German states under Otto Von Bismark's (and by extension Moltke's) control. 4 years Later the confederation renamed itself the German Empire and the King of Prussia was also made Emperor of Germany.
 
-### Auftragstaktik's Impact on World War II
+## Auftragstaktik's Impact on World War II
 
 The changes military philosophy were so successful that by the beginning of WWII they had been expanded all the way to the lowest levels of leadership.
 
@@ -67,9 +66,9 @@ What actually failed what the French command strategy. The German military philo
 
 As the German High Command became increasingly paranoid, they permitted Auftragstaktik to be executed to lessening degrees, centralizing decision-making within the upper ranks. However Auftragstaktik doesn't end there. The German Army continued to maintain this philosophy through reconstruction and even does today. Further, the US Army Combined Arms Center adopted Auftragstaktik (under the name Mission Command) as official doctrine in 2012.
 
-## Principles of the Mission Command Philosophy
+# Principles of the Mission Command Philosophy
 
-### Principles of US Mission Command Philosophy
+## Principles of US Mission Command Philosophy
 
 > As the Army's philosophy of command, mission command emphasizes that command is essentially a human endeavor. Successful commanders understand that their leadership directs the development of teams and helps to establish mutual trust and shared understanding throughout the force. Commanders provide a clear intent to their forces that guides subordinates' actions while promoting freedom of action and initiative. Subordinates, by understanding the commander's intent and the overall common objective, are then able to adapt to rapidly changing situations and exploit fleeting opportunities. They are given the latitude to accomplish assigned tasks in a manner that best fits the situation. Subordinates understand that they have an obligation to act and synchronize their actions with the rest of the force. Likewise, commanders influence the situation and provide direction and guidance while synchronizing their own operations. They encourage subordinates to take action, and they accept prudent risks to create opportunity and to seize the initiative.
 
@@ -121,7 +120,7 @@ These thoughts are summarized in The Principles of the Mission Command Philosoph
 
 • Risk Acceptance
 
-#### Competence
+### Competence
 
 > Leaders supplement institutional and organizational training and education with continuous self-development. Self-development is particularly important for the skills that rely on the art of command, which is further developed by reading and studying the art of war. These skills can also be developed through coursework, simulations and experience.
 
@@ -131,7 +130,7 @@ These thoughts are summarized in The Principles of the Mission Command Philosoph
 
 • Organization values experience and training.
 
-#### Build cohesive teams through mutual trust
+### Build cohesive teams through mutual trust
 
 > Mutual trust is essential to successful mission command, and it must flow throughout the chain of command. Subordinates are more willing to exercise initiative when they believe their commander trusts them. They will also be more willing to exercise initiative if they believe their commander will accept and support the outcome of their decisions. Likewise, commanders delegate greater authority to subordinates who have demonstrated tactical and technical competency and whose judgment they trust.
 
@@ -141,7 +140,7 @@ These thoughts are summarized in The Principles of the Mission Command Philosoph
 
 • Trust enables the exercise of Disciplined Initiative.
 
-#### Create shared understanding
+### Create shared understanding
 
 > An important source of shared understanding is open and clear communications between leaders and Soldiers. Commanders can also aid shared understanding by exhibiting a demeanor and personal mannerisms that reinforce, or at least do not contradict, their spoken message. Units develop the ability to communicate through familiarity, trust, a shared philosophy, and experiences. Sharing a common perception of military problems also leads to shared understanding.
 
@@ -155,7 +154,7 @@ These thoughts are summarized in The Principles of the Mission Command Philosoph
 
 • "Collaboration is more than coordination. It is multiple people and organizations working together towards a common goal by sharing knowledge and building consensus. It requires dialogue that involves the candid exchange of ideas or opinions among participants and encourages frank discussions in areas of disagreement.' (ADP 6.0 2019)
 
-#### Provide a clear commander's intent
+### Provide a clear commander's intent
 
 > The commander's intent succinctly describes what constitutes success for the operation. Commanders convey their intent in a format they determine most suitable to the situation. It may include the operation's purpose, key tasks, and conditions that define the end state. When describing the purpose of the operation, the commander's intent does not restate the "why" of the mission statement. Rather, it describes the broader purpose of the unit's operation in relationship to the higher commander's intent and concept of operations. Doing this allows subordinates to gain insight into what is expected of them, what constraints apply, and, most importantly, why the mission is being conducted. If it is longer than a brief paragraph it is probably too long.
 
@@ -165,7 +164,7 @@ These thoughts are summarized in The Principles of the Mission Command Philosoph
 
 • "A clearly defined end state promotes unity of effort among the force and with unified action partners." (ADP 6.0 2019) - Commanders Intent enables Shared Understanding
 
-#### Exercise disciplined initiative
+### Exercise disciplined initiative
 
 > Leaders and subordinates who exercise disciplined initiative create opportunity by taking action to develop a situation without asking for further guidance Commanders rely on subordinates to act to meet their intent not simply adhere to a plan that is no longer working A subordinate's initiative may be the starting point for seizing, retaining, and exploiting the operational initiative by forcing an enemy to respond to friendly action.
 
@@ -177,7 +176,7 @@ These thoughts are summarized in The Principles of the Mission Command Philosoph
 
 • Exercising Disciplined Initiative is exercising autonomy.
 
-#### Use mission orders
+### Use mission orders
 
 > Mission command requires commanders to issue mission orders. Mission orders are directives that emphasize to subordinates the results to be attained, not how they are to achieve them. Mission orders enable subordinates to understand the situation, their commander's mission and intent, and their own tasks. Subordinate commanders decide how to accomplish their own mission. The commander's intent and concept of operations set guidelines that provide unity of effort while allowing subordinate commanders to exercise initiative in planning, preparing, and executing their operations.
 
@@ -189,7 +188,7 @@ These thoughts are summarized in The Principles of the Mission Command Philosoph
 
 • Mission Orders enable the exercise of Disciplined Initiative.
 
-#### Accept prudent risk
+### Accept prudent risk
 
 Reasonably estimating and intentionally accepting risk is not gambling. Gambling is making a decision in which the commander risks the force without a reasonable level of information about the outcome. Therefore, commanders avoid gambles. Commanders carefully determine risks, analyze and minimize as many hazards as possible, and then accept risk to accomplish the mission.
 
@@ -203,9 +202,9 @@ Reasonably estimating and intentionally accepting risk is not gambling. Gambling
 
 • Unrealistic risk avoidance is detrimental to mission success.
 
-## Other Examples
+# Other Examples
 
-### Grant and Sherman
+## Grant and Sherman
 
 > "It is my design, if the enemy keep quiet and allow me to take the initiative in the Spring Campaign to work all parts of the Army together, and, somewhat, toward a common center.... You I propose to move against Johnston's Army, to break it up and to get into the interior of the enemy's country as far as you can, inflicting all the damage you can against their War resources. I do not propose to lay down for you a plan of Campaign, but simply to lay down the work it is desirable to have done and Leave you free to execute in your own way. Submit to me however as early as you can your plan of operation."
 
@@ -213,22 +212,22 @@ Reasonably estimating and intentionally accepting risk is not gambling. Gambling
 
 Before the 1864 campaign to drive back the southern armies, Grant issued a mission command to Sherman (although it wouldn't have been known by this name at the time since Moltke wouldn't publish his field guide for large unit commanders till 5 years later). In the command Grant expressed his Commanders Intent and issued conditions for success. Sherman was free to provide more specific instructions then to his Army commanders and they to their corps commanders and so on. Sherman replied to Grant with his statement of work restating what Grant's expectations were (in his own words) and specifying some small details of how he intended to proceed.
 
-### Little Round Top
+## Little Round Top
 
 On the second day of the Battle of Gettysburg, after a hard previous day retreating through the city, General Meade had developed a defensive strategy in a fishhook shape which extended from Cutps HiLl to Little Round Top. He intentionally wanted to fill the space between these two natural barriers in order to strengthen his flanks against attack. General Sickles' Ill Corps were to extend the defense across Cemetery Ridge and defend Little Round top at the far left flank. Sickles however identified a personally more favorable position further west along a road and in the peach orchard. This however didn't consider Meade's intent, because with Little Round Top unguarded, the Union left flank was exposed. Meade noticed that the Ill Corps was missing while he was scouting for an appropriate position for the V Corps (which had been in reserve); at approximately the same time the Confederate attack commenced. Meade deployed his chief engineer, General Warren, to investigate the situation, who found that Little Round Top was only occupied by a small signal corp stationed there. Knowing his commander's intent, Warren immediately sent his staff officers to locate any units in the vicinity to cover the left flank. It was the V Corps who responded to the request. General Sykes quickly dispatched a messenger to his first division instructing them to move to Little Round Top. However, the messenger first encounter the V Corps 3rd Division commander, General Vincent, who
 also knowing Meade's intent and the urgency of the situation, deployed his division instead; successfully defending the Union left flank and preventing an otherwise guaranteed Union defeat on the 2nd day.
 
 While Sickles showed undisciplined initiative, not understandiAg the significance of little round top at a professional level, Warren, Sykes, and Vincent (who was mortally wounded on Little Round Top) had the necessary understanding of their commander's intent and mastery of their trade to exercise disciplined initiative to win the day.
 
-### Tarin Kowt
+## Tarin Kowt
 
-At the end of 2001, following the 9/11 attacks, Special Forces ODA 574 received the mission command "infiltrate the Oruzgan province, link up with Hamid Karzai and his Pashtun fighters, and advise and assist his forces in order to destabilize and eliminate the Tali ban regime there." Karzai indicated that to succeed they would need to capture the Tatiban center of operations in the area, Tarin Kowt. The ODA only had a dozen soldiers plus 150 Afghan militia, which wouldn't be enough to take the town so the ODA started recruiting, training, and arming friendly Afghans.
+At the end of 2001, following the 9/11 attacks, Special Forces ODA 574 received the mission command "infiltrate the Oruzgan province, link up with Hamid Karzai and his Pashtun fighters, and advise and assist his forces in order to destabilize and eliminate the Taliban regime there." Karzai indicated that to succeed they would need to capture the Taliban center of operations in the area, Tarin Kowt. The ODA only had a dozen soldiers plus 150 Afghan militia, which wouldn't be enough to take the town so the ODA started recruiting, training, and arming friendly Afghans.
 
-To the ODA commander's surprise, the people ofTarin Kowt, rose upon their own and overthrew the Tali ban Leadership. They contacted Karzai begging for support, because they feared the Taliban would come back and kill them. The ODA commander had to make an assessment of risk; he may not have enough forces to protect the city, but the opportunity was unprecedented. He chose to support the city, and the forces moved to Tarin Kowt to assist. Taking the initiative and accepting prudent risk, the ODA was able within a couple days to recruit and train a significant enough local militia to repel hundreds of Taliban fighters who attempted to regain control of the town.
+To the ODA commander's surprise, the people of Tarin Kowt, rose upon their own and overthrew the Taliban Leadership. They contacted Karzai begging for support, because they feared the Taliban would come back and kill them. The ODA commander had to make an assessment of risk; he may not have enough forces to protect the city, but the opportunity was unprecedented. He chose to support the city, and the forces moved to Tarin Kowt to assist. Taking the initiative and accepting prudent risk, the ODA was able within a couple days to recruit and train a significant enough local militia to repel hundreds of Taliban fighters who attempted to regain control of the town.
 
-## What it means to producing products for the defense sector
+# What it means to producing products for the defense sector
 
-### Comparison with Agile Values and Principles
+## Comparison with Agile Values and Principles
 
 While the Mission Command Principles don't directly map to the Agile Values, it's clear to see the relationship of purpose. Auftragstaktik was designed to achieve objective results through the empowering of the soldiers closest to the front-lines to respond to emergent issues. Similarly the Agile Values support the achievement of objective results through the empowerment of the engineers closest to solution development to respond to important changes in the customer's needs.
 
@@ -274,7 +273,7 @@ The remaining Agile principles are:
 
 12 At regular intervals, the team reflects on how to become more effective, then tunes and adjusts its behavior accordingly.
 
-### Comparison with Daniel Pink's Autonomy, Mastery, Purpose
+## Comparison with Daniel Pink's Autonomy, Mastery, Purpose
 
 Mission Command more closely aligns with Daniel Pink's aspects of organizational motivation, Autonomy, Mastery and Purpose, from his book Drive. Another similar layout is Richard Ryan's three psychological needs: Autonomy, Mastery, and Connection. Many Agile leaders use these values to support the cultivation of positive organizational cultures which are flexible, capable, and aligned.
 We can find all 4 of these principles within the Mission Command philosophy
@@ -285,7 +284,7 @@ We can find all 4 of these principles within the Mission Command philosophy
 
 • Connection is facilitated by Mutual Trust and Shared Understanding
 
-### When communicating with the customer
+## When communicating with the customer
 
 Every person is different, with different experiences and skills. It's good to have a large tool belt of communications tools to support your conversations. Many of our customers already understand Agile strategies, and for them, no change is needed. However, many of our customers are more comfortable with other execution strategies. Being able to relate Agile practices to the principles of Mission Command may be useful in some cases in convincing the customer to try a more Agile approach to work. When receiving an objection from someone who is probably familiar with Mission Command philosophy, you might pivot your language to be easier to understand. Some examples:
 
@@ -295,13 +294,13 @@ Every person is different, with different experiences and skills. It's good to h
 
 • If the person is concerned that leadership isn't centralized enough; focus more on how we communicate for shared understanding among the team.
 
-### However not all military members are familiar with or support the mission command philosophy
+## However not all military members are familiar with or support the mission command philosophy
 
 Even as it was demonstrated an effective command strategy within US forces, there can be significant opposition to the philosophy. Even the 2019 version of ADP 6,0 rolls back some of it's more progressive language, and, ironically, includes a section criticizing it's use.
 On account of this, it's often more effective to talk about effective command and control techniques rather than naming the philosophies themselves.
 Also note that this is codified by the Army Combined Arms Institute. While these philosophies are also common in the Air Force, especially among pilots, the terminology may differ slightly. Air Force officers almost always have a basic understanding of the philosophies (Sun Tzu's Art of War has been required academy reading and he supported many of these principles 2000 years before Auftragstaktik). I have seen a lack of these philosophies among Air Force civil service members, however. This has included most of my interactions with AF acquisitions contracting, although, with care, I've seen contracting officers convinced of the efficacy of these strategies.
 
-### What we can learn about our Agile execution
+## What we can learn about our Agile execution
 
 • Exercise disciplined initiative vs undisciplined initiative.
 
@@ -311,7 +310,7 @@ Also note that this is codified by the Army Combined Arms Institute. While these
 
 • Encourage a culture of continuous professional development
 
-## Conclusion
+# Conclusion
 
 Consider ways to include the Mission Command principles into your daily worklife in order to improve operational Agility.
 
