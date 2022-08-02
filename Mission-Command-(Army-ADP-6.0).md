@@ -86,7 +86,8 @@ Command is a human endeavor. Leadership:
 
 • promotes freedom of action
 
-• gives subordinates latitude to accomplish assigned tasks in a manner that best fist the situation • provides direction and guidance
+• gives subordinates latitude to accomplish assigned tasks in a manner that best fist the situation 
+• provides direction and guidance
 
 • synchronizes their own operations
 
@@ -126,7 +127,9 @@ These thoughts are summarized in The Principles of the Mission Command Philosoph
 
 --ADP 6.0 Mission Command, July 2019
 
-• "Competent ... teams are the basis of effective mission command." (ADP 6.0 2019) - Competence enables autonomy. • Culture of continuous self-development.
+• "Competent ... teams are the basis of effective mission command." (ADP 6.0 2019) - Competence enables autonomy. 
+
+• Culture of continuous self-development.
 
 • Organization values experience and training.
 
@@ -136,7 +139,9 @@ These thoughts are summarized in The Principles of the Mission Command Philosoph
 
 -- ADP 6.0 Mission Command, July 2019
 
-• "Trust is based on personal qualities, such as professional competence, character, and commitment." (ADP 6.0 2019) • Trust is earned overtime through shared experiences.
+• "Trust is based on personal qualities, such as professional competence, character, and commitment." (ADP 6.0 2019) 
+
+• Trust is earned over time through shared experiences.
 
 • Trust enables the exercise of Disciplined Initiative.
 
@@ -166,7 +171,7 @@ These thoughts are summarized in The Principles of the Mission Command Philosoph
 
 ### Exercise disciplined initiative
 
-> Leaders and subordinates who exercise disciplined initiative create opportunity by taking action to develop a situation without asking for further guidance Commanders rely on subordinates to act to meet their intent not simply adhere to a plan that is no longer working A subordinate's initiative may be the starting point for seizing, retaining, and exploiting the operational initiative by forcing an enemy to respond to friendly action.
+> Leaders and subordinates who exercise disciplined initiative create opportunity by taking action to develop a situation without asking for further guidance Commanders rely on subordinates to act to meet their intent, not simply adhere to a plan that is no longer working. A subordinate's initiative may be the starting point for seizing, retaining, and exploiting the operational initiative by forcing an enemy to respond to friendly action.
 
 -- ADP 6.0 Mission Command, July 2019
 
@@ -190,7 +195,7 @@ These thoughts are summarized in The Principles of the Mission Command Philosoph
 
 ### Accept prudent risk
 
-Reasonably estimating and intentionally accepting risk is not gambling. Gambling is making a decision in which the commander risks the force without a reasonable level of information about the outcome. Therefore, commanders avoid gambles. Commanders carefully determine risks, analyze and minimize as many hazards as possible, and then accept risk to accomplish the mission.
+> Reasonably estimating and intentionally accepting risk is not gambling. Gambling is making a decision in which the commander risks the force without a reasonable level of information about the outcome. Therefore, commanders avoid gambles. Commanders carefully determine risks, analyze and minimize as many hazards as possible, and then accept risk to accomplish the mission.
 
 -- ADP 6.0 Mission Command, July 2019
 
