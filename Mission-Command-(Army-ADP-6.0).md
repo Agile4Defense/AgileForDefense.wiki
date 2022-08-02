@@ -1,15 +1,23 @@
 # Auftragstaktik Full Text 
 ## Introduction
 I came upon this topic somewhat accidently. I was learning about the Battle of France, and why France fell so fast. It took only 6 weeks for the German military to defeat the French despite all the advantages that the French had. What I discovered was something that's already well known, but I had never heard of. Not only was it well known, but it was already US Army doctrine.
+
 > "Mission command: the exercise of authority and direction by the commander using mission orders to enable disciplined initiative within the commander's intent to empower agile and adaptive leaders in the conduct of unified land operations."
 
 -- ADP 6.0 Mission Command May 2012
+
 Auftragstaktik, or Mission Command in English, is a military philosophy developed by Prussian military scholars in the early 19th century. This philosophy turns traditional command and control on it's head by pushing authority as close to the front lines (the military experts actually fighting) as possible. In warfare, problems are often emergent, meaning they arise suddenly and unexpectedly. Static planning doesn't enable people to respond to emergent issues, so to address this, Auftragstaktik focuses on distributed fluid decision making and mutual trust between commander and unit. What I find most interesting about this philosophy, though, is how much it has in common with 'Agile" thinking.
+
 It's not uncommon that I've heard objections to "Agile" such as:
+
 > Agile is just a fad, it will eventually just fade away.
+
 or
+
 > Agile thinking isn't compatible with the DoD's native command and control philosophy.
+
 However, studying the history and content of Auftragstaktik not only shows that this style of thinking is possible in the military context, but that it has a long rich history in military thought and our customer has already adopted this philosophy, as a matter of necessity, to address dangerous emergent problems.
+
 ### History
 The story of Auftragstaktik starts with Napoleon Bonaparte. Napoleon was the Emperor of France (Empereur des Fran çais) from 1804 to 1814. Napoleon had significantly expanded the French Empire through military action and the King of Prussia, Fredrick William III, as upset that Napoleon's conquest of Europe was decreasing Prussian influence on the continent In order to stop that he started a war with
 France However, by 1806 Napoleon, accompanied by his Grande Armee of 180,000 soldiers, had invaded Prussia This campaign ended quickly, culminating in a decisive Prussian defeat at the twin battles of Jena and Auerstedt At this point Fredrick was no longer able to maintain command of his army, due to the loss of too many of his officers, and Prussia felt under French rule. Napoleon went on t6 defeat the Russian army and reorganize Prussia, splitting it in half creating the state of Westphalia.
