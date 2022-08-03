@@ -5,9 +5,9 @@
 -- ADP 6.0 Mission Command May 2012
 
 # Objections
-## Agile is a fad
-## Agile practices can't work in the DoD
-## Agile isn't compatible with military culture
+<span style="font-size:4em;">Agile is a fad
+Agile practices can't work in the DoD
+Agile isn't compatible with military culture</span>
 
 * Not only are the above objections FALSE
 * but the military already has it's own Agile practices codified in the military doctrine of "Mission Command"
