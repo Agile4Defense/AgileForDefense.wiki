@@ -20,7 +20,7 @@
 ![Prussian Parade in Paris](https://upload.wikimedia.org/wikipedia/commons/3/3a/Prussians_parade_thru_Paris_March_1871.jpg)
 * This philosophy didn't stop there but continued to be developed to the point that final authority had been pushed to front-line unit leaders by the beginning of WWII, which was a decisive factor in the unprecedentedly quick defeat of the French by German forces.
 
-# Principles
+# Principles (Autonomy and Alignment)
 The US Army's doctrine on Mission Command is ADP 6.0 which was published in 2012. [Accessible here.](https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN18314-ADP_6-0-000-WEB-3.pdf)
 
 * Competence
