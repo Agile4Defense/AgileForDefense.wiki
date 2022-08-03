@@ -15,6 +15,8 @@ Not only are the above objections false, but the US military already has it's ow
 
 # History
 * Napoleon defeated Prussian army in 1806, and segmented the country
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Iena.jpg/907px-Iena.jpg)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Battle_of_Jena.jpg/535px-Battle_of_Jena.jpg)
 * This defeat started a revolution in military philosophy in Prussia
 * Field Marshall von Moltke developed the mission command philosophy, which focused on trust and unit autonomy
 * This philosophy eventually enabled the Prussian army to invade France and capture Paris in 1871
