@@ -1,6 +1,6 @@
 # Introduction
 
-> "Mission command: the exercise of authority and direction by the commander using mission orders to enable disciplined initiative within the commander's intent to empower agile and adaptive leaders in the conduct of unified land operations."
+> "Mission command: the exercise of authority and direction ... to empower agile and adaptive leaders in the conduct of unified land operations."
 
 -- ADP 6.0 Mission Command May 2012
 
