@@ -19,6 +19,7 @@ Not only are the above objections false, but the US military already has it's ow
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Battle_of_Jena.jpg/535px-Battle_of_Jena.jpg)
 * This defeat started a revolution in military philosophy in Prussia
 * Field Marshall von Moltke developed the mission command philosophy, which focused on trust and unit autonomy
+![](https://upload.wikimedia.org/wikipedia/commons/9/9f/Field_Marshal_Count_Helmuth_von_Moltke.jpg)
 * This philosophy eventually enabled the Prussian army to invade France and capture Paris in 1871
 ![Prussian Parade in Paris](https://upload.wikimedia.org/wikipedia/commons/3/3a/Prussians_parade_thru_Paris_March_1871.jpg)
 * This philosophy didn't stop there but continued to be developed to the point that final authority had been pushed to front-line unit leaders by the beginning of WWII, which was a decisive factor in the unprecedentedly quick defeat of the French by German forces.
