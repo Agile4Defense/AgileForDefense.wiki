@@ -42,43 +42,50 @@ The US Army's doctrine on Mission Command is ADP 6.0 which was published in 2012
 * Mission Orders
 * Risk Acceptance
 
+
 ## Competence
 
-> Leaders supplement institutional and organizational training and education with continuous self-development. Self-development is particularly important for the skills that rely on the art of command, which is further developed by reading and studying the art of war. These skills can also be developed through coursework, simulations and experience.
+> Leaders supplement institutional and organizational training and education with continuous self-development.
 
---ADP 6.0 Mission Command, July 2019
+-- ADP 6.0 Mission Command, July 2019
 
-• "Competent ... teams are the basis of effective mission command." (ADP 6.0 2019) - Competence enables autonomy. 
+> "Competent ... teams are the basis of effective mission command."
 
-• Culture of continuous self-development.
+-- ADP 6.0 Mission Command, July 2019
 
-• Organization values experience and training.
+* Competence enables autonomy. 
+* Culture of continuous self-development.
+* Organization values experience and training.
+
 
 ## Build cohesive teams through mutual trust
 
-> Mutual trust is essential to successful mission command, and it must flow throughout the chain of command. Subordinates are more willing to exercise initiative when they believe their commander trusts them. They will also be more willing to exercise initiative if they believe their commander will accept and support the outcome of their decisions. Likewise, commanders delegate greater authority to subordinates who have demonstrated tactical and technical competency and whose judgment they trust.
+> Mutual trust is essential to successful mission command, and it must flow throughout the chain of command. Subordinates are more willing to exercise initiative when they believe their commander trusts them. They will also be more willing to exercise initiative if they believe their commander will accept and support the outcome of their decisions.
 
 -- ADP 6.0 Mission Command, July 2019
 
-• "Trust is based on personal qualities, such as professional competence, character, and commitment." (ADP 6.0 2019) 
+> Trust is based on personal qualities, such as professional competence, character, and commitment.
 
-• Trust is earned over time through shared experiences.
+-- ADP 6.0 Mission Command, July 2019
 
-• Trust enables the exercise of Disciplined Initiative.
+* Trust is earned over time through shared experiences.
+* Trust enables the exercise of Disciplined Initiative.
+
 
 ## Create shared understanding
 
-> An important source of shared understanding is open and clear communications between leaders and Soldiers. Commanders can also aid shared understanding by exhibiting a demeanor and personal mannerisms that reinforce, or at least do not contradict, their spoken message. Units develop the ability to communicate through familiarity, trust, a shared philosophy, and experiences. Sharing a common perception of military problems also leads to shared understanding.
+> An important source of shared understanding is open and clear communications between leaders and Soldiers. ... Units develop the ability to communicate through familiarity, trust, a shared philosophy, and experiences.
 
 -- ADP 6.0 Mission Command, July 2019
 
-• Clear communication is an important source of Shared Understanding.
+> Collaboration is more than coordination. It is multiple people and organizations working together towards a common goal by sharing knowledge and building consensus. It requires dialogue that involves the candid exchange of ideas or opinions among participants and encourages frank discussions in areas of disagreement.
 
-• Trust enables the creation of a Shared Understanding.
+-- ADP 6.0 Mission Command, July 2019
 
-• Training and doctrine can also be sources of Shared Understanding.
+* Clear communication is an important source of Shared Understanding.
+* Trust enables the creation of a Shared Understanding.
+* Training and doctrine can also be sources of Shared Understanding.
 
-• "Collaboration is more than coordination. It is multiple people and organizations working together towards a common goal by sharing knowledge and building consensus. It requires dialogue that involves the candid exchange of ideas or opinions among participants and encourages frank discussions in areas of disagreement.' (ADP 6.0 2019)
 
 ## Provide a clear commander's intent
 
@@ -86,21 +93,26 @@ The US Army's doctrine on Mission Command is ADP 6.0 which was published in 2012
 
 -- ADP 6.0 Mission Command, July 2019
 
-• The Commanders Intent represents the operational success end state
-
-• "A clearly defined end state promotes unity of effort among the force and with unified action partners." (ADP 6.0 2019) - Commanders Intent enables Shared Understanding
-
-## Exercise disciplined initiative
-
-> Leaders and subordinates who exercise disciplined initiative create opportunity by taking action to develop a situation without asking for further guidance Commanders rely on subordinates to act to meet their intent, not simply adhere to a plan that is no longer working. A subordinate's initiative may be the starting point for seizing, retaining, and exploiting the operational initiative by forcing an enemy to respond to friendly action.
+> A clearly defined end state promotes unity of effort among the force and with unified action partners.
 
 -- ADP 6.0 Mission Command, July 2019
 
-• "Disciplined initiative refers to the duty individual subordinates have to exercise initiative within the constraints of the commander' s intent to achieve the desired end state." (ADP 6.0 2019) - Exercising Disciplined Initiative is a duty.
+* The Commanders Intent represents the operational success end state
+* Providing a clear Commanders Intent enables Shared Understanding
 
-• Exercising Disciplined Initiative creates opportunities.
 
-• Exercising Disciplined Initiative is exercising autonomy.
+## Exercise disciplined initiative
+
+> Leaders and subordinates who exercise disciplined initiative create opportunity by taking action to develop a situation without asking for further guidance. Commanders rely on subordinates to act to meet their intent, not simply adhere to a plan that is no longer working. A subordinate's initiative may be the starting point for seizing, retaining, and exploiting the operational initiative by forcing an enemy to respond to friendly action.
+
+-- ADP 6.0 Mission Command, July 2019
+
+> Disciplined initiative refers to the duty individual subordinates have to exercise initiative within the constraints of the commander's intent to achieve the desired end state
+
+* Exercising Disciplined Initiative is a duty.
+* Exercising Disciplined Initiative creates opportunities.
+* Exercising Disciplined Initiative is exercising autonomy.
+
 
 ## Use mission orders
 
@@ -108,11 +120,13 @@ The US Army's doctrine on Mission Command is ADP 6.0 which was published in 2012
 
 -- ADP 6.0 Mission Command, July 2019
 
-• "An order should not trespass upon the province of a subordinate. It should contain everything that the subordinate must know to carry out his mission, but nothing more." (FM 100-5, Tentative Field Service Regulations, Operations, 1939)
+> An order should not trespass upon the province of a subordinate. It should contain everything that the subordinate must know to carry out his mission, but nothing more.
 
-• Mission Orders are results oriented directives.
+-- FM 100-5, Tentative Field Service Regulations, Operations, 1939
 
-• Mission Orders enable the exercise of Disciplined Initiative.
+* Mission Orders are results oriented directives.
+* Mission Orders enable the exercise of Disciplined Initiative.
+
 
 ## Accept prudent risk
 
@@ -120,13 +134,14 @@ The US Army's doctrine on Mission Command is ADP 6.0 which was published in 2012
 
 -- ADP 6.0 Mission Command, July 2019
 
-• "Risk is the exposure of someone or something valued to danger, harm, or loss. Because risk is part of every operation, it cannot be avoided." (ADP 6.0 2019)
+> Risk is the exposure of someone or something valued to danger, harm, or loss. Because risk is part of every operation, it cannot be avoided."
 
-• Accepting prudent risk is different than gambling.
+-- ADP 6.0 Mission Command, July 2019
 
-• Successful commanders avoid gambles.
+* Accepting prudent risk is different than gambling.
+* Successful commanders avoid gambles.
+* Unrealistic risk avoidance is detrimental to mission success.
 
-• Unrealistic risk avoidance is detrimental to mission success.
 
 # Connection
 
