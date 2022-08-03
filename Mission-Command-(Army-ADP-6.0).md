@@ -5,7 +5,7 @@
 -- ADP 6.0 Mission Command May 2012
 
 # Objections
-<span style="font-size:4em;">Agile is a fad
+<span style="font-size:8em;">Agile is a fad
 
 Agile practices can't work in the DoD
 
