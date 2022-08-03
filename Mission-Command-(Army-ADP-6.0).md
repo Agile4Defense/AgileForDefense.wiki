@@ -6,7 +6,9 @@
 
 # Objections
 <span style="font-size:4em;">Agile is a fad
+
 Agile practices can't work in the DoD
+
 Agile isn't compatible with military culture</span>
 
 * Not only are the above objections FALSE
