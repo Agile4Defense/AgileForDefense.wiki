@@ -23,6 +23,7 @@
 # Principles
 The US Army's doctrine on Mission Command is ADP 6.0 which was published in 2012. [Accessible here.](https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN18314-ADP_6-0-000-WEB-3.pdf)
 
+* Competence
 * Mutual Trust
 * Shared Understanding 
 * Commanders Intent 
