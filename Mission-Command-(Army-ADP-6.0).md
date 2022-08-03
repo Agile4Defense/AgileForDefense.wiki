@@ -174,14 +174,13 @@ We can find all 4 of these principles within the Mission Command philosophy
 
 Consider ways to include the Mission Command principles into your daily worklife in order to improve operational Agility.
 
-• Pursue professional Competence and excellence
+* Pursue professional Competence and excellence
+* Work on establishing a culture of Mutual trust, whether you're in formal leadership or are someone who's actually solving customer problems.
+* Make a point to enhance Shared Understanding. There are lots of ways to do this. E.g. present a lightning talk at A4D, ensure you have regular communication with your leadership, ensure anyone who depends on your leadership is getting the understanding they need to be successful.
+* Recognize risk and mitigate it, but don't delay on exploiting opportunities in hope that the risk will entirely abate.
 
-• Work on establishing a culture of Mutual trust, whether you're in formal leadership or are someone who's solving our customer's problems.
 
-• Make a point to enhance Shared Understanding. There are lots of ways to do this. E.g. present at a lunch and learn, ensure you have regular communication with your leadership, ensure anyone who depends on your leadership is getting the understanding they need to be successful.
-
-• The above is particularly true with understanding the intent of our leaders so that we are empowered to take Disciplined Initiative • Recognize risk and mitigate it, but don't delay on exploiting opportunities in hope that the risk will entirely abate.
-
+# Sources
 `https://fas.org/irp/`­doddir/army/adp6 O.pdf`
 
 `https://apl2s.dtic.mit/dtic/tr/fu[[text/u2/­­a563054.pdf`
