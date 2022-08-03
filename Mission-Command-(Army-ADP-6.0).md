@@ -11,7 +11,7 @@ Agile practices can't work in the DoD
 
 Agile isn't compatible with military culture
 
-Not only are the above objections false, but the US military already has it's own Agile-like practices codified in the military doctrine of "Mission Command"
+Not only are the above objections false, but the US military already has it's own Agile-like practices codified in military doctrine of "Mission Command"
 
 # History
 * Napoleon defeated Prussian army in 1806, and segmented the country
