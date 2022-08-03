@@ -11,7 +11,7 @@ Agile practices can't work in the DoD
 
 Agile isn't compatible with military culture
 
-Not only are the above objections false, but the US military already has it's own Agile-like practices codified in military doctrine of "Mission Command"
+Not only are the above objections false, but the US military already has its own Agile-like practices codified in military doctrine of "Mission Command"
 
 # History
 * Napoleon defeated Prussian army in 1806, and segmented the country
@@ -37,7 +37,7 @@ The US Army's doctrine on Mission Command is ADP 6.0 which was published in 2012
 * Competence
 * Mutual Trust
 * Shared Understanding 
-* Commanders Intent 
+* Commander's Intent 
 * Disciplined Initiative 
 * Mission Orders
 * Risk Acceptance
@@ -97,8 +97,8 @@ The US Army's doctrine on Mission Command is ADP 6.0 which was published in 2012
 
 -- ADP 6.0 Mission Command, July 2019
 
-* The Commanders Intent represents the operational success end state
-* Providing a clear Commanders Intent enables Shared Understanding
+* The Commander's Intent represents the operational success end state
+* Providing a clear Commander's Intent enables Shared Understanding
 
 
 ## Exercise disciplined initiative
@@ -124,7 +124,7 @@ The US Army's doctrine on Mission Command is ADP 6.0 which was published in 2012
 
 -- FM 100-5, Tentative Field Service Regulations, Operations, 1939
 
-* Mission Orders are results oriented directives.
+* Mission Orders are results-oriented directives.
 * Mission Orders enable the exercise of Disciplined Initiative.
 
 
@@ -167,12 +167,12 @@ We can find all 4 of these principles within the Mission Command philosophy
 
 * Autonomy is key to Mission Command success and is reflected in the principle of Exercising Disciplined Initiative. 
 * Mastery is analogous to the Competence principle.
-* Purpose aligns with Mission Orders and Commanders Intent, and
+* Purpose aligns with Mission Orders and Commander's Intent, and
 * Connection is facilitated by Mutual Trust and Shared Understanding
 
 # Conclusion
 
-Consider ways to include the Mission Command principles into your daily worklife in order to improve operational Agility.
+Consider ways to include the Mission Command principles into your daily work-life in order to improve operational Agility.
 
 * Pursue professional Competence and excellence
 * Work on establishing a culture of Mutual trust, whether you're in formal leadership or are someone who's actually solving customer problems.
@@ -198,18 +198,18 @@ Consider ways to include the Mission Command principles into your daily worklife
 
 ## Grant and Sherman
 
-> "It is my design, if the enemy keep quiet and allow me to take the initiative in the Spring Campaign to work all parts of the Army together, and, somewhat, toward a common center.... You I propose to move against Johnston's Army, to break it up and to get into the interior of the enemy's country as far as you can, inflicting all the damage you can against their War resources. I do not propose to lay down for you a plan of Campaign, but simply to lay down the work it is desirable to have done and Leave you free to execute in your own way. Submit to me however as early as you can your plan of operation."
+> "It is my design, if the enemy keep quiet and allow me to take the initiative in the Spring Campaign to work all parts of the Army together, and, somewhat, toward a common center... I propose to move against Johnston's Army, to break it up and to get into the interior of the enemy's country as far as you can, inflicting all the damage you can against their War resources. I do not propose to lay down for you a plan of Campaign, but simply to lay down the work it is desirable to have done and leave you free to execute in your own way. Submit to me however as early as you can your plan of operation."
 
 --General Grant's mission command to General Sherman regarding the 1864 campaign
 
-Before the 1864 campaign to drive back the southern armies, Grant issued a mission command to Sherman (although it wouldn't have been known by this name at the time since Moltke wouldn't publish his field guide for large unit commanders till 5 years later). In the command Grant expressed his Commanders Intent and issued conditions for success. Sherman was free to provide more specific instructions then to his Army commanders and they to their corps commanders and so on. Sherman replied to Grant with his statement of work restating what Grant's expectations were (in his own words) and specifying some small details of how he intended to proceed.
+Before the 1864 campaign to drive back the southern armies, Grant issued a mission command to Sherman (although it wouldn't have been known by this name at the time since Moltke wouldn't publish his field guide for large unit commanders till 5 years later). In the command Grant expressed his Commander's Intent and issued conditions for success. Sherman was free to provide more specific instructions then to his Army commanders and they to their corps commanders and so on. Sherman replied to Grant with his statement of work restating what Grant's expectations were (in his own words) and specifying some small details of how he intended to proceed.
 
 ## Little Round Top
 
-On the second day of the Battle of Gettysburg, after a hard previous day retreating through the city, General Meade had developed a defensive strategy in a fishhook shape which extended from Cutps HiLl to Little Round Top. He intentionally wanted to fill the space between these two natural barriers in order to strengthen his flanks against attack. General Sickles' Ill Corps were to extend the defense across Cemetery Ridge and defend Little Round top at the far left flank. Sickles however identified a personally more favorable position further west along a road and in the peach orchard. This however didn't consider Meade's intent, because with Little Round Top unguarded, the Union left flank was exposed. Meade noticed that the Ill Corps was missing while he was scouting for an appropriate position for the V Corps (which had been in reserve); at approximately the same time the Confederate attack commenced. Meade deployed his chief engineer, General Warren, to investigate the situation, who found that Little Round Top was only occupied by a small signal corp stationed there. Knowing his commander's intent, Warren immediately sent his staff officers to locate any units in the vicinity to cover the left flank. It was the V Corps who responded to the request. General Sykes quickly dispatched a messenger to his first division instructing them to move to Little Round Top. However, the messenger first encounter the V Corps 3rd Division commander, General Vincent, who
+On the second day of the Battle of Gettysburg, after a hard previous day retreating through the city, General Meade had developed a defensive strategy in a fishhook shape which extended from Culps Hill to Little Round Top. He intentionally wanted to fill the space between these two natural barriers in order to strengthen his flanks against attack. General Sickles' Ill Corps were to extend the defense across Cemetery Ridge and defend Little Round top at the far left flank. Sickles however identified a personally more favorable position further west along a road and in the peach orchard. This however didn't consider Meade's intent, because with Little Round Top unguarded, the Union left flank was exposed. Meade noticed that the Ill Corps was missing while he was scouting for an appropriate position for the V Corps (which had been in reserve); at approximately the same time the Confederate attack commenced. Meade deployed his chief engineer, General Warren, to investigate the situation, who found that Little Round Top was only occupied by a small signal corp stationed there. Knowing his commander's intent, Warren immediately sent his staff officers to locate any units in the vicinity to cover the left flank. It was the V Corps who responded to the request. General Sykes quickly dispatched a messenger to his first division instructing them to move to Little Round Top. However, the messenger first encounters the V Corps 3rd Division commander, General Vincent, who
 also knowing Meade's intent and the urgency of the situation, deployed his division instead; successfully defending the Union left flank and preventing an otherwise guaranteed Union defeat on the 2nd day.
 
-While Sickles showed undisciplined initiative, not understandiAg the significance of little round top at a professional level, Warren, Sykes, and Vincent (who was mortally wounded on Little Round Top) had the necessary understanding of their commander's intent and mastery of their trade to exercise disciplined initiative to win the day.
+While Sickles showed undisciplined initiative, not understanding the significance of little round top at a professional level, Warren, Sykes, and Vincent (who was mortally wounded on Little Round Top) had the necessary understanding of their commander's intent and mastery of their trade to exercise disciplined initiative to win the day.
 
 ## Tarin Kowt
 
