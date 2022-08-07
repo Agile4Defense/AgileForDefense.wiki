@@ -9,11 +9,24 @@ We anticipate doing up to three lightning talks a month on a first come first se
 | Speaker        | Topic                                         |
 | -------------- | --------------------------------------------- |
 | Eric Ewing     | Red and Blue Work from Leadership is Language |
-| Steve Miller   | Lessons from the book 'Switch'                |
 |                |                                               |
 
 
 # Past Topics
+
+## August 2022
+
+| Speaker        | Topic                                         |
+| -------------- | --------------------------------------------- |
+| Eric Ewing     | Mission Command (Army ADP 6.0)                |
+
+
+## July 2022
+
+| Speaker        | Topic                                         |
+| -------------- | --------------------------------------------- |
+| Steve Miller   | Lessons from the book 'Switch'                |
+
 
 ## June 2022
 
