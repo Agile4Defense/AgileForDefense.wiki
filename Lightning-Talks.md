@@ -18,7 +18,7 @@ We anticipate doing up to three lightning talks a month on a first come first se
 
 | Speaker        | Topic                                         |
 | -------------- | --------------------------------------------- |
-| Eric Ewing     | Mission Command (Army ADP 6.0)                |
+| Eric Ewing     | [Mission Command (Army ADP 6.0)](https://github.com/Agile4Defense/AgileForDefense/wiki/Mission-Command-(Army-ADP-6.0)) |
 
 
 ## July 2022
