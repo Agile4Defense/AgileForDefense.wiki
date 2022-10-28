@@ -15,6 +15,21 @@ We anticipate doing up to three lightning talks a month on a first come first se
 
 # Past Topics
 
+## October 2022
+
+| Speaker        | Topic                                                                                                       |
+| -------------- | ----------------------------------------------------------------------------------------------------------- |
+| Matt Herrick   | Fierce Conversations - Achieving Success at Work and in Life One Conversation at a Time                     |
+| Jason Smith    | Implementing Cloud Solution and Container Management within the DoD to Enable Teams and Advance the Mission |
+
+
+## September 2022
+
+| Speaker        | Topic                                         |
+| -------------- | --------------------------------------------- |
+| Michelle Hill  | Creative Acts for Curious People              |
+
+
 ## August 2022
 
 | Speaker        | Topic                                         |
