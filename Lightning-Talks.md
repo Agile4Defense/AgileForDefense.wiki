@@ -9,18 +9,22 @@ We anticipate doing up to three lightning talks a month on a first come first se
 | Speaker        | Topic                                         |
 | -------------- | --------------------------------------------- |
 | Eric Ewing     | Red and Blue Work from Leadership is Language |
-| TADS TBD       | Hardening Rancher in a DoD environment        |
 
 # Scheduled Topics
 
+# Past Topics
+
 ## January 2023
 
-| Speaker        | Topic                                                                                                       |
-| -------------- | ----------------------------------------------------------------------------------------------------------- |
+| Speaker        | Topic                                                                                                                 |
+| -------------- | --------------------------------------------------------------------------------------------------------------------- |
 | Mike Ballou    | [The Fifth Discipline and Systems Thinking](https://github.com/mikeblaa/book-notes/blob/main/the-fifth-discipline.md) |
 
+## November 2022
 
-# Past Topics
+| Speaker        | Topic                                  |
+| -------------- | -------------------------------------- |
+| TADS TBD       | Hardening Rancher in a DoD environment |
 
 ## October 2022
 
@@ -39,8 +43,8 @@ We anticipate doing up to three lightning talks a month on a first come first se
 
 ## August 2022
 
-| Speaker        | Topic                                         |
-| -------------- | --------------------------------------------- |
+| Speaker        | Topic                                                                                                                  |
+| -------------- | ---------------------------------------------------------------------------------------------------------------------- |
 | Eric Ewing     | [Mission Command (Army ADP 6.0)](https://github.com/Agile4Defense/AgileForDefense/wiki/Mission-Command-(Army-ADP-6.0)) |
 
 
