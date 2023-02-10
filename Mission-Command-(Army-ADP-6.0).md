@@ -32,7 +32,7 @@ Not only are the above objections false, but the US military already has its own
 * This philosophy didn't stop there but continued to be developed to the point that final authority had been pushed to front-line unit leaders by the beginning of WWII, which was a decisive factor in the unprecedentedly quick defeat of the French by German forces.
 
 # Principles (Autonomy and Alignment)
-The US Army's doctrine on Mission Command is ADP 6.0 which was published in 2012. [Accessible here.](https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN18314-ADP_6-0-000-WEB-3.pdf)
+The US Army's doctrine on Mission Command is ADP 6.0 which was published in 2012. [Accessible here.](https://irp.fas.org/doddir/army/adrp6_0.pdf)
 
 * Competence
 * Mutual Trust
