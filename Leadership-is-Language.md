@@ -73,7 +73,7 @@
 
 ## Commit, Not Comply
 * Commitment is internal, however compliance is forced by an external source.
-* Leaders should delivery vision and set objectives.
+* Leaders should deliver vision and set objectives.
 * Don't expect compliance but rather get commitment to meet objectives.
 * This is how you transition from Bluework to Redwork.
 
