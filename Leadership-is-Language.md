@@ -1,6 +1,6 @@
 # Leadership is Language by David Marquet
 ## The Author
-* David Marquet is a Navy Captain best known for his radical improvement of performance on the submarine "Sante Fe".
+* David Marquet is a Navy Captain best known for his radical impact on the crew's performance on the submarine "Sante Fe".
 * He promotes a leadership style called "Intent-based Leadership".
 * He's an expert on delegate empowerment and leadership.
 
