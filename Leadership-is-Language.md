@@ -68,7 +68,7 @@
 
 ## Collaborate, Not Coerce
 * "[a push for consensus] is just coercion disguised as collaboration, -- 'Build Consensus' or 'Get everyone on the same page' is just another way of saying 'I am right, and you need to change your thinking.'" - Marquet
-* When in Bluework, vote before discussiong (which optimizing divergence and benefits bluework).
+* When in Bluework, vote before discussion (which optimizes divergence and benefits bluework).
 * As a leader offer your opinion last to avoid driving the team towards convergence.
 
 ## Commit, Not Comply
