@@ -109,6 +109,8 @@ The US Army's doctrine on Mission Command is ADP 6.0 which was published in 2012
 
 > Disciplined initiative refers to the duty individual subordinates have to exercise initiative within the constraints of the commander's intent to achieve the desired end state
 
+-- ADP 6.0 Mission Command, July 2019
+
 * Exercising Disciplined Initiative is a duty.
 * Exercising Disciplined Initiative creates opportunities.
 * Exercising Disciplined Initiative is exercising autonomy.
